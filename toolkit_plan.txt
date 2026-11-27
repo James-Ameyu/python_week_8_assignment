@@ -1,0 +1,20 @@
+PROJECT: Personal Mini-Toolkit
+FILE: toolkit.py
+
+TOOLS (3):
+1. To-Do List Manager: Lets the user add tasks, view current tasks, or remove a completed task while the program runs.
+   - Concepts used: list (mutable tasks list), loop (sub-menu loop), conditional (if/elif/else for actions and empty-list checks), f-string.
+
+2. Number Guessing Game: Lets the user try to guess a secret number between 1 and 20 until they get it right or run out of attempts.
+   - Concepts used: loop (attempt loop), conditional (high/low/win/out-of-attempts checks), f-string.
+
+3. Grade & Score Evaluator: Converts a numeric test score (0-100) into a letter grade and encouraging study feedback.
+   - Concepts used: conditional (grade threshold branches and input range check), f-string.
+
+EXACT MENU TEXT:
+=== PERSONAL MINI-TOOLKIT ===
+1. To-Do List Manager
+2. Number Guessing Game
+3. Grade & Score Evaluator
+4. Quit
+Enter your choice (1-4):
